@@ -1,5 +1,7 @@
 # ◎ PONG//DUO — two-player Pong
 
+**▶ [Play / try it live in your browser](https://slicingreaper.github.io/widgets/?w=pongduo)**: the real widget code, no install.
+
 ![macOS](https://img.shields.io/badge/macOS-Übersicht-3ef0ff?style=flat-square&logo=apple&logoColor=white&labelColor=040914) ![Vibecoded](https://img.shields.io/badge/vibecoded-with%20Claude-ff5ad9?style=flat-square&labelColor=040914)
 
 Classic Pong for two people on one keyboard. Same height as the other widgets, three of them wide (714 × 314). No backend: the game runs entirely in the widget.
