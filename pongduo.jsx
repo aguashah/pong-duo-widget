@@ -1,5 +1,5 @@
 // PONG//DUO — two-player Pong for Übersicht. Same 314 px height as PONG//SOLO, 3 columns wide (714 = 3 × 230 + 2 × 12 gaps).
-// Install: double-click install.command in this repo (https://github.com/SlicingReaper/pong-duo-widget).
+// Install: double-click install.command in this repo (https://github.com/aguashah/pong-duo-widget).
 // No backend: the game runs entirely in the widget. Scores: ~/Library/Application Support/STUDYTERM/pongduo-scores
 //   (one line: "<left wins> <right wins> <last left> <last right> <best rally> <matches>").
 //
